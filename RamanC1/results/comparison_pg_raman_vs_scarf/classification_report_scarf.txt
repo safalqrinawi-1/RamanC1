@@ -1,0 +1,8 @@
+                       precision    recall  f1-score   support
+
+Rigid mode acceptable       0.85      0.86      0.85       300
+Compensation required       0.87      0.86      0.87       329
+
+             accuracy                           0.86       629
+            macro avg       0.86      0.86      0.86       629
+         weighted avg       0.86      0.86      0.86       629

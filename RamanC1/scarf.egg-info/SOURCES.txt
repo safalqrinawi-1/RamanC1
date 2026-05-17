@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+scarf/__init__.py
+scarf/dataset.py
+scarf/loss.py
+scarf/model.py
+scarf.egg-info/PKG-INFO
+scarf.egg-info/SOURCES.txt
+scarf.egg-info/dependency_links.txt
+scarf.egg-info/requires.txt
+scarf.egg-info/top_level.txt
